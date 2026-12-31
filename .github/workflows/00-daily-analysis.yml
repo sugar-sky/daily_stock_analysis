@@ -486,6 +486,7 @@ jobs:
           # 可选值: tickplus, tencent, akshare_sina, efinance, akshare_em, tickflow, tushare
           # 推荐 TickPlus；未显式配置顺序时，TICKPLUS_API_KEY 自动启用 tickplus 优先。
           REALTIME_SOURCE_PRIORITY: ${{ vars.REALTIME_SOURCE_PRIORITY }}
+          FUTU_HK_REALTIME_SOURCE_PRIORITY: yfinance
           
         run: |
           # 解析自选股配置：
